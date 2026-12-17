@@ -1,9 +1,9 @@
 {
-  "appName": "Color Sort Mania",
-  "packageId": "com.yourname.colorsort",
+  "appName": "devil trap",
+  "packageId": "com.priya.deviltrap",
   "versionCode": 1,
   "versionName": "1.0.0",
   "backgroundColor": "#0E1330",
-  "privacyUrl": "",
-  "configUrl": ""
+  "privacyUrl": "https://priya098hub.github.io/privacy.html",
+  "configUrl": "https://priya098hub.github.io/config.json"
 }
